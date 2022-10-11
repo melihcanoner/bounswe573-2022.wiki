@@ -2,8 +2,8 @@
 
 | Date        | Topic              | Duration (h)  |
 | :---        |    :----:          |      ---:     |
-| 10.11.2022  | Studying Git       |      1.0      |
-| 10.11.2022  | Wikidata Examining |      1.0      |
+| 10.10.2022  | Studying Git       |      1.0      |
+| 10.10.2022  | Wikidata Examining |      1.0      |
 
 ### Git as a Version Management System
 
