@@ -1,5 +1,10 @@
 # Week 1 -  Git and Wikidata
 
+| Date        | Topic              | Duration (h)  |
+| :---        |    :----:          |      ---:     |
+| 10.11.2022  | Studying Git       |      1.0      |
+| 10.11.2022  | Wikidata Examining |      1.0      |
+
 ### Git as a Version Management System
 
 Git is a version control tool which provides to compare code versions and work with other developers. 
