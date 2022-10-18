@@ -1,9 +1,9 @@
 # Week 2: Requirements Elicitation
 
-| Date        | Topic               | Duration (h)  |
-| :---        |    :----:           |      ---:     |
-| 17.10.2022  | Preparing questions |      2.0      |
-                for requirements             
+| Date        | Topic                                | Duration (h)  |
+| :---        |    :----:                            |      ---:     |
+| 17.10.2022  | Preparing questions for requirements |      2.0      |
+                           
 
 ## Questions
 
