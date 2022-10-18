@@ -2,8 +2,8 @@
 
 | Date        | Topic               | Duration (h)  |
 | :---        |    :----:           |      ---:     |
-| 17.10.2022  | Preparing questions |      1.0      |
-|             | for requirements    |      1.0      |
+| 17.10.2022  | Preparing questions |      2.0      |
+                for requirements             
 
 ## Questions
 
